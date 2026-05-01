@@ -1,0 +1,19 @@
+Reference String:
+1, 2, 3, 4, 1, 2, 5, 1, 2, 3, 4, 5
+Frames = 3
+
+FIFO:
+Page Faults = 9
+
+LRU:
+Page Faults = 10
+
+MRU:
+Page Faults = 7
+
+Optimal:
+Page Faults = 7
+
+Result:
+Minimum Page Faults = 7
+Algorithms: MRU and Optimal
